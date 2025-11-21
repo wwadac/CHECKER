@@ -12,7 +12,7 @@ logger = logging.getLogger(__name__)
 
 class ComplaintBot:
     def __init__(self):
-        self.API_ID = '29385016'
+        self.API_ID = 29385016
         self.API_HASH = '3c57df8805ab5de5a23a032ed39b9af9'
         self.BOT_TOKEN = '8324933170:AAFatQ1T42ZJ70oeWS2UJkcXFeiwUFCIXAk'
         
@@ -330,3 +330,4 @@ if __name__ == '__main__':
     finally:
         if hasattr(bot, 'conn'):
             bot.conn.close()
+
